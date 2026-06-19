@@ -1,0 +1,56 @@
+@use "../utilities/variables" as *;
+
+.pagina-error {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background-color: $color-negro;
+    color: $color-blanco;
+    text-align: center;
+}
+
+.error-contenedor {
+    width: min(100%, 600px);
+
+    h1 {
+        margin-bottom: 15px;
+        font-family: "Saira", sans-serif;
+        font-size: clamp(2rem, 6vw, 3.5rem);
+    }
+
+    p {
+        margin-bottom: 25px;
+        font-family: "Saira", sans-serif;
+    }
+}
+
+.error-codigo {
+    margin: 0;
+    color: $color-rojo;
+    font-family: "Saira", sans-serif;
+    font-size: clamp(6rem, 20vw, 12rem);
+    font-weight: 700;
+    line-height: 1;
+}
+
+.error-boton {
+    display: inline-block;
+    padding: 12px 28px;
+    border: 1px solid $color-blanco;
+    color: $color-blanco;
+    font-family: "Saira", sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.3s ease, border-color 0.3s ease,
+        color 0.3s ease, transform 0.3s ease;
+
+    &:hover,
+    &:focus-visible {
+        background-color: $color-rojo;
+        border-color: $color-rojo;
+        color: $color-negro;
+        transform: translateY(-3px);
+    }
+}

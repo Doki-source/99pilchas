@@ -1,0 +1,101 @@
+@use "../utilities/variables" as *;
+
+.barra99pilchas {
+    width: 100%;
+    background-color: $color-negro;
+    color: $color-rojo;
+    border: 1px solid $color-negro;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    z-index: 2;
+
+    .barra99pilchas-track {
+        display: flex;
+        width: max-content;
+        animation: moverBarra 18s linear infinite;
+    }
+
+    span {
+        font-weight: bold;
+        font-size: 14px;
+        white-space: nowrap;
+        padding: 4px 30px 4px 0;
+    }
+}
+
+@keyframes moverBarra {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+// Navegación compartida para todas las páginas internas
+.header-navegacion {
+    background-color: $color-negro;
+    color: $color-blanco;
+    padding: 45px 80px 25px;
+    position: relative;
+    text-align: center;
+
+    .lupa-icono,
+    .iconolupa {
+        position: absolute;
+        top: 55px;
+        left: 80px;
+        font-size: 28px;
+    }
+
+    .persona-carrito {
+        position: absolute;
+        top: 55px;
+        right: 80px;
+        display: flex;
+        gap: 25px;
+        font-size: 28px;
+    }
+}
+
+.header-navegacion-menu {
+    width: 100%;
+    margin-top: 45px;
+    font-family: "Saira", sans-serif;
+
+    ul {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: center;
+        align-items: center;
+        gap: 45px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        white-space: nowrap;
+    }
+
+    li {
+        flex: 0 0 auto;
+    }
+
+    a {
+        display: inline-block;
+        color: $color-blanco;
+        font-family: "Saira", sans-serif;
+        font-size: 14px;
+        font-weight: bold;
+        text-decoration: none;
+        transition: color 0.3s ease, transform 0.3s ease;
+
+        &:hover,
+        &:focus-visible,
+        &[aria-current="page"] {
+            color: $color-rojo;
+            transform: translateY(-2px);
+        }
+    }
+}

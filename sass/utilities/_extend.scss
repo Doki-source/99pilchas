@@ -1,0 +1,11 @@
+%titulo-principal {
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+%card-producto {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}

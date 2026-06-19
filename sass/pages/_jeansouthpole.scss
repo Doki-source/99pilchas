@@ -1,0 +1,235 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixin" as mixin;
+@use "../utilities/extend";
+
+
+
+
+
+.seccion-producto {
+    min-height: 100vh;
+    background-color: $color-negro;
+    color: $color-blanco;
+    display: grid;
+    grid-template-columns: 55% 45%;
+    gap: 45px;
+    padding: 60px 90px 80px;
+    align-items: start;
+}
+
+.fotosjean-lateral {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.southpole-miniaturas {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    flex-shrink: 0;
+
+    img {
+        width: 75px;
+        height: 75px;
+        object-fit: cover;
+        cursor: pointer;
+    }
+}
+
+.southpole-imagen-principal {
+    width: 100%;
+    max-width: 500px;
+
+    img {
+        width: 100%;
+        height: auto;
+        max-height: 560px;
+        object-fit: contain;
+        display: block;
+    }
+}
+
+.info-southpole {
+    padding-top: 20px;
+
+    a {
+        color: $color-blanco;
+        text-decoration: none;
+
+        &:hover {
+            color: $color-rojo;
+        }
+    }
+
+    h1 {
+        @extend %titulo-principal;
+        color: $color-blanco;
+        font-size: 32px;
+        margin: 10px 0 15px;
+        text-align: left;
+    }
+}
+
+.hilo-detalle-producto {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.precio-southpole {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.southpole-cuotas,
+.southpole-descuento,
+.detalles-medios-pago {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.talle-southpole {
+    margin-top: 25px;
+
+    p {
+        font-size: 14px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+}
+
+.southpole-talles-opciones {
+    display: flex;
+    gap: 10px;
+
+    button {
+        background-color: transparent;
+        color: $color-blanco;
+        border: 1px solid $color-blanco;
+        padding: 5px 10px;
+        font-size: 14px;
+        cursor: pointer;
+
+        &:hover {
+            background-color: $color-blanco;
+            color: $color-negro;
+        }
+    }
+}
+
+.detalles-southpole-compra {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.cantidad-de-jeans {
+    display: flex;
+    align-items: center;
+    border: 1px solid #333;
+
+    button {
+        background-color: transparent;
+        color: $color-blanco;
+        border: none;
+        padding: 12px 18px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    span {
+        padding: 0 18px;
+        font-weight: bold;
+    }
+}
+
+.agregar-carrito {
+    background-color: #344852;
+    color: $color-blanco;
+    border: none;
+    padding: 12px 70px;
+    font-weight: bold;
+    cursor: pointer;
+
+    &:hover {
+        background-color: $color-rojo;
+        color: $color-negro;
+    }
+}
+
+.descripcion-southpole {
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+@media (max-width: 992px) {
+
+    .seccion-producto {
+        grid-template-columns: 1fr;
+        padding: 40px 25px 70px;
+    }
+
+    .fotosjean-lateral {
+        justify-content: center;
+    }
+
+    .southpole-imagen-principal {
+        max-width: 560px;
+    }
+
+    .info-southpole {
+        max-width: 650px;
+        margin: 0 auto;
+        padding-top: 0;
+    }
+
+    .detalles-southpole-compra {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 576px) {
+    .header-navegacion .iconolupa,
+
+    .seccion-producto {
+        padding: 30px 18px 60px;
+    }
+
+    .fotosjean-lateral {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .southpole-miniaturas {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .southpole-imagen-principal {
+        max-width: 100%;
+    }
+
+    .info-southpole h1 {
+        font-size: 24px;
+    }
+
+    .detalles-southpole-compra {
+        flex-direction: column;
+    }
+
+    .cantidad-de-jeans {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .agregar-carrito {
+        width: 100%;
+        padding: 12px 20px;
+    }
+}

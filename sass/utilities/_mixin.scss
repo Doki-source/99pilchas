@@ -1,0 +1,12 @@
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin boton-base {
+    border-radius: 20px;
+    padding: 8px 35px;
+    text-decoration: none;
+    transition: 0.3s;
+}

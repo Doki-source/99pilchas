@@ -1,0 +1,122 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixin" as mixin;
+@use "../utilities/extend";
+
+
+
+.seccion-productos {
+    background-color: $color-negro;
+    color: $color-blanco;
+    min-height: 100vh;
+    padding: 35px 80px 100px;
+}
+
+.productos-titulo {
+    @extend %titulo-principal;
+    max-width: 950px;
+    margin: 0 auto 55px;
+    text-align: center;
+
+}
+
+.productos-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 80px 35px;
+}
+
+.producto-card {
+    @extend %card-producto;
+    position: relative;
+    color: $color-blanco;
+    text-align: center;
+
+    img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        margin-bottom: 15px;
+        transition: 0.3s;
+    }
+
+    h2 {
+        font-size: 15px;
+        font-weight: bold;
+        margin: 0 0 8px;
+    }
+
+    p {
+        font-size: 15px;
+        font-weight: bold;
+        margin: 0;
+    }
+
+    &:hover {
+        img {
+            transform: scale(1.03);
+        }
+    }
+}
+
+
+
+
+.productos-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: $color-negro;
+    border-top: 1px solid #222;
+    color: $color-blanco;
+    text-align: center;
+    padding: 12px 20px;
+    font-size: 13px;
+    font-weight: bold;
+
+    p {
+        margin: 0;
+    }
+
+    a {
+        color: $color-blanco;
+        margin-left: 20px;
+        text-decoration: underline;
+
+        &:hover {
+            color: $color-rojo;
+        }
+    }
+}
+
+@media (max-width: 992px) {
+
+    .seccion-productos {
+        padding: 35px 25px 90px;
+    }
+
+    .productos-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 55px 25px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .seccion-productos {
+        padding: 30px 18px 80px;
+    }
+
+    .productos-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .producto-card img {
+        height: auto;
+        max-height: 360px;
+        object-fit: contain;
+    }
+}

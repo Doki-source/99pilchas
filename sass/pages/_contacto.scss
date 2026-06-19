@@ -1,0 +1,124 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixin" as mixin;
+@use "../utilities/extend";
+
+.header-contacto {
+    background-color: $color-negro;
+    color: $color-blanco;
+    padding: 45px 80px 25px;
+    position: relative;
+    text-align: center;
+
+    .header-contacto__nav {
+        ul {
+            list-style: none;
+            @include mixin.flex-center;
+            gap: 45px;
+            padding: 0;
+            margin: 0;
+        }
+
+        a {
+            @include mixin.boton-base;
+            color: $color-blanco;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+
+            &:hover {
+                color: $color-rojo;
+            }
+        }
+    }
+}
+
+.pagina-contacto {
+    background-color: $color-negro;
+    color: $color-blanco;
+    min-height: 100vh;
+    padding: 70px 20px;
+}
+
+.contacto-contenedor {
+    max-width: 520px;
+    margin: 0 auto;
+
+    .contacto-breadcrumb {
+        font-size: 13px;
+        font-weight: bold;
+        margin-bottom: 25px;
+
+        a {
+            color: $color-blanco;
+            text-decoration: none;
+
+            &:hover {
+                color: $color-rojo;
+            }
+        }
+    }
+
+    h1 {
+        @extend %titulo-principal;
+        color: $color-rojo;
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+}
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    .campo-formulario {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        label {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            background-color: transparent;
+            border: 1px solid #444;
+            color: $color-blanco;
+            padding: 15px;
+            font-size: 14px;
+            outline: none;
+
+            &::placeholder {
+                color: #777;
+            }
+
+            &:focus {
+                border-color: $color-rojo;
+            }
+        }
+
+        textarea {
+            min-height: 150px;
+            resize: none;
+        }
+    }
+
+    .boton-enviar {
+        background-color: #344852;
+        color: $color-blanco;
+        border: none;
+        padding: 16px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+
+        &:hover {
+            background-color: $color-rojo;
+            color: $color-negro;
+        }
+    }
+}

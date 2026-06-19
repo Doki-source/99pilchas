@@ -1,0 +1,44 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixin" as mixin;
+
+.footer99pilchas {
+    background-color: $color-negro;
+    color: $color-blanco;
+    text-align: center;
+    padding: 25px 0;
+
+    nav {
+        margin-bottom: 15px;
+
+        ul {
+            list-style: none;
+            @include mixin.flex-center;
+            gap: 35px;
+            padding: 0;
+            margin: 0;
+        }
+
+        a {
+            text-decoration: none;
+            color: $color-blanco;
+            font-weight: bold;
+
+            &:hover {
+                color: $color-rojo;
+            }
+        }
+    }
+
+    p {
+        margin: 8px 0 0;
+        font-size: 14px;
+    }
+
+    a {
+        color: $color-blanco;
+
+        &:hover {
+            color: $color-rojo;
+        }
+    }
+}

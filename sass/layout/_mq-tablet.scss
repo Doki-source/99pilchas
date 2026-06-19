@@ -1,0 +1,167 @@
+@use "../utilities/variables" as *;
+
+@media (max-width: 992px) {
+    header:not(.header-navegacion) {
+        min-height: 100vh;
+    }
+
+    header:not(.header-navegacion) .header99pilchas {
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    header:not(.header-navegacion) h1 {
+        font-size: 60px;
+    }
+
+    header:not(.header-navegacion) nav ul {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .header-navegacion {
+        padding: 25px 15px;
+
+        .lupa-icono,
+        .iconolupa {
+            left: 25px;
+            top: 42px;
+        }
+
+        .persona-carrito {
+            right: 25px;
+            top: 42px;
+        }
+    }
+
+    .header-navegacion-menu {
+        width: 100%;
+        overflow-x: auto;
+        scrollbar-width: thin;
+
+        ul {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: center;
+            width: max-content;
+            min-width: 100%;
+            gap: 24px;
+            margin: 0;
+            padding: 0 15px;
+            white-space: nowrap;
+        }
+
+        li {
+            flex: 0 0 auto;
+        }
+
+        a {
+            display: inline-block;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+    }
+
+    .destacados {
+        padding: 60px 20px 90px;
+    }
+
+    .destacados .destacados-contenedor {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .destacados .destacados-lateral {
+        display: none;
+    }
+
+    .destacados .destacados-grid {
+        max-width: 720px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer99pilchas nav ul {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .barra99pilchas span {
+        font-size: 12px;
+    }
+
+    header:not(.header-navegacion) h1 {
+        font-size: 42px;
+    }
+
+    header:not(.header-navegacion) nav ul {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    header:not(.header-navegacion) nav a {
+        display: inline-block;
+        padding: 8px 24px;
+    }
+
+    .header-navegacion {
+        padding: 20px 8px;
+
+        .lupa-icono,
+        .iconolupa,
+        .persona-carrito {
+            display: none;
+        }
+    }
+
+    .header-navegacion-menu {
+        margin-top: 0;
+        overflow-x: auto;
+
+        ul {
+            flex-direction: row;
+            flex-wrap: nowrap;
+            justify-content: flex-start;
+            width: max-content;
+            min-width: auto;
+            gap: 16px;
+            padding: 0 10px;
+        }
+
+        a {
+            padding: 6px 0;
+            font-size: 11px;
+        }
+    }
+
+    .destacados h2 {
+        font-size: 24px;
+    }
+
+    .destacados .destacados-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .destacados .producto img {
+        height: auto;
+        max-height: 360px;
+        object-fit: contain;
+    }
+
+    .footer99pilchas {
+        padding: 20px 12px;
+    }
+
+    .footer99pilchas nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer99pilchas p {
+        font-size: 12px;
+    }
+}

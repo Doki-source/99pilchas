@@ -1,0 +1,164 @@
+<!doctype html>
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+      content="Solicitá la cancelación de una compra realizada en 99 PILCHAS mediante el formulario de arrepentimiento."
+      name="description"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&amp;family=Saira:ital,wght@0,100..900;1,100..900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link href="../css/main.css" rel="stylesheet" />
+    <title>Reembolso | 99 PILCHAS</title>
+  </head>
+  <body>
+    <header class="header-navegacion">
+      <nav aria-label="Navegación principal" class="header-navegacion-menu">
+        <ul>
+          <li>
+            <a href="../index.html">Inicio</a>
+          </li>
+          <li>
+            <a href="./productos.html">Productos</a>
+          </li>
+          <li>
+            <a href="./sobrenosotros.html">Sobre nosotros</a>
+          </li>
+          <li>
+            <a href="./contacto.html">Contacto</a>
+          </li>
+          <li>
+            <a aria-current="page" href="./arrepentimiento.html">Reembolso</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="pagina-contacto">
+      <section class="contacto-contenedor">
+        <h1>Reembolso</h1>
+        <p>
+          Si te arrepentiste de una compra, podés pedir la cancelación enviando
+          este formulario con tu número de orden. Tenés como máximo hasta 10
+          días corridos desde que recibiste el producto.
+        </p>
+        <form
+          action="https://formspree.io/f/xdavqdjz"
+          class="formulario-contacto"
+          method="POST"
+        >
+          <input
+            name="tipo_formulario"
+            type="hidden"
+            value="Arrepentimiento de compra"
+          />
+          <div class="campo-formulario">
+            <label for="nombre"> Nombre </label>
+            <input
+              autocomplete="name"
+              id="nombre"
+              name="nombre"
+              placeholder="ej: María Pérez"
+              required=""
+              type="text"
+            />
+          </div>
+          <div class="campo-formulario">
+            <label for="email"> Email </label>
+            <input
+              autocomplete="email"
+              id="email"
+              name="email"
+              placeholder="ej: tuemail@email.com"
+              required=""
+              type="email"
+            />
+          </div>
+          <div class="campo-formulario">
+            <label for="telefono"> Teléfono </label>
+            <input
+              autocomplete="tel"
+              id="telefono"
+              name="telefono"
+              placeholder="ej: 1123445567"
+              type="tel"
+            />
+          </div>
+          <div class="campo-formulario">
+            <label for="numero-orden"> Número de orden </label>
+            <input
+              id="numero-orden"
+              name="numero_orden"
+              placeholder="ej: #000123"
+              required=""
+              type="text"
+            />
+          </div>
+          <div class="campo-formulario">
+            <label for="mensaje"> Motivo de cancelación </label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              placeholder="Contanos brevemente el motivo de la cancelación"
+              required=""
+              rows="5"
+            ></textarea>
+          </div>
+          <button class="boton-enviar" type="submit">Enviar solicitud</button>
+        </form>
+      </section>
+    </main>
+    <footer class="footer99pilchas">
+      <nav aria-label="Navegación secundaria">
+        <ul>
+          <li>
+            <a href="../index.html">Inicio</a>
+          </li>
+          <li>
+            <a href="./productos.html">Productos</a>
+          </li>
+          <li>
+            <a href="./sobrenosotros.html">Sobre nosotros</a>
+          </li>
+          <li>
+            <a href="./contacto.html">Contacto</a>
+          </li>
+          <li>
+            <a href="./arrepentimiento.html">Reembolso</a>
+          </li>
+        </ul>
+      </nav>
+      <p>
+        Copyright 99.PILCHAS - 20495519393 - 2026. Todos los derechos
+        reservados.
+      </p>
+      <p>
+        Defensa de las y los consumidores. Para reclamos
+
+        <a
+          href="https://www.argentina.gob.ar/produccion/defensadelconsumidor/formulario"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          ingresá acá.
+        </a>
+        <span>/</span>
+        <a href="./arrepentimiento.html"> Botón de arrepentimiento. </a>
+      </p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
